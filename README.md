@@ -81,3 +81,5 @@ A 3-tier architecture separates concerns into distinct layers:
 ## Summary
 
 This architecture demonstrates a secure, scalable, and production-style deployment using AWS core services while remaining cost-efficient and easy to understand.
+
+# Submit
