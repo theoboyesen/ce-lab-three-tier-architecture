@@ -1,0 +1,12 @@
+Application Tier:
+- 3 EC2 instances (t3.micro)
+- Private subnets
+- No public IP
+
+Data Tier:
+- 1 EC2 instance (placeholder DB)
+- Private subnet
+- Private IP: 10.0.21.10 (or equivalent)
+
+Presentation Tier:
+- Application Load Balancer

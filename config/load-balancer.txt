@@ -1,0 +1,12 @@
+Type: Application Load Balancer
+Scheme: Internet-facing
+
+Listeners:
+- HTTP (80)
+
+Target Group:
+- EC2 instances (application tier)
+- Health check: /health
+
+Subnets:
+- Public subnets (AZ-A, AZ-B)

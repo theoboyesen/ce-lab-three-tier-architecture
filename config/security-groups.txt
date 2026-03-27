@@ -1,0 +1,11 @@
+alb-sg:
+- Inbound: 80,443 from 0.0.0.0/0
+- Outbound: 80 to app-tier-sg
+
+app-tier-sg:
+- Inbound: 80 from alb-sg
+- Outbound: All (or DB ports)
+
+data-tier-sg:
+- Inbound: 3306,5432 from app-tier-sg
+- Outbound: None
